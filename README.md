@@ -28,7 +28,7 @@ The Power BI report includes four interactive dashboard pages:
 
 ## Dashboard Screenshots
 
-You can view all four Power BI dashboard pages in the PDF below:
+You can view all Power BI dashboard pages in the PDF below:
 
 [View Dashboard Screenshots (PDF)](./final%20Dashboard%20screenshots.pdf)
 ## Project File
