@@ -26,25 +26,13 @@ The Power BI report includes four interactive dashboard pages:
 3. **Customer Demographics & Geospatial Analysis** – Explores customer demographics and geographical fraud patterns.
 4. **Risk & Time Patterns** – Analyzes risk scores and fraud trends over time.
 
-## Dashboard Screenshots
-
-### 1. Transaction & Fraud Overview
-![Transaction & Fraud Overview](Screenshots/dashboard-1.png)
-
-### 2. Merchant & Category Risk Analysis
-![Merchant & Category Risk Analysis](Screenshots/dashboard-2.png)
-
-### 3. Customer Demographics & Geospatial Analysis
-![Customer Demographics & Geospatial Analysis](Screenshots/dashboard-3.png)
-
-### 4. Risk & Time Patterns
-![Risk & Time Patterns](Screenshots/dashboard-4.png)
 
 ## Project File
 
 The complete Power BI project file can be accessed and downloaded from Google Drive:
 
-[Download TruLedger Power BI Project](https://drive.google.com/drive/folders/10_6DJ36WHwDZbrP1kFNVwLGoveOJywmz?usp=sharing)
+[https://drive.google.com/drive/folders/10_6DJ36WHwDZbrP1kFNVwLGoveOJywmz?usp=sharing]
+
 
 ## Project Goal
 
